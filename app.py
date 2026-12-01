@@ -12,7 +12,6 @@ filtered = df[df["Contract"] == contract]
 #write some metrics
 st.write("Customers:", len(filtered))
 st.write("Churn rate:", round(filtered["Churn Value"].mean(), 3))
-st.write(ab)
 
 st.dataframe(filtered)
 
